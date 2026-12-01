@@ -331,6 +331,12 @@ body.text-mode .button-list li a {
   border-width: 1px 2px 2px 1px !important;
 }
 
+body.text-mode .filter {
+  background: none !important;
+  border: solid var(--black) 2px !important;
+  border-width: 1px 2px 2px 1px !important;
+}
+
 body.text-mode .filter-active {
   background: var(--black) !important;
 }

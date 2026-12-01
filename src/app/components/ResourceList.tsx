@@ -80,7 +80,7 @@ export function ResourceTagFilters({ tags, pageLocale, activeTag, onTagChange }:
       <div className={styles.filterButtons}>
         <button
           type="button"
-          className={!activeTag ? `${styles.filterButton} ${styles.filterButtonActive} filter-active` : styles.filterButton}
+          className={!activeTag ? `${styles.filterButton} ${styles.filterButtonActive} filter-active` : `${styles.filterButton} filter`}
           onClick={() => onTagChange(null)}
         >
           {t("ResourcesPage.allTags", "All", pageLocale)}
@@ -93,7 +93,7 @@ export function ResourceTagFilters({ tags, pageLocale, activeTag, onTagChange }:
             <button
               key={normalizedTag}
               type="button"
-              className={isActive ? `${styles.filterButton} ${styles.filterButtonActive} filter-active` : styles.filterButton}
+              className={isActive ? `${styles.filterButton} ${styles.filterButtonActive} filter-active` : `${styles.filterButton} filter`}
               onClick={() => onTagChange(isActive ? null : normalizedTag)}
               aria-pressed={isActive}
             >
@@ -146,7 +146,7 @@ const ResourceList = ({
             <button
               key={`${resource.name}-${normalizedTag}`}
               type="button"
-              className={isActive ? `${styles.tag} ${styles.tagActive} filter-active` : styles.tag}
+              className={isActive ? `${styles.tag} ${styles.tagActive} filter-active` : `${styles.tag} filter`}
               onClick={() => onTagChange?.(isActive ? null : normalizedTag)}
               aria-pressed={isActive}
             >
