@@ -20,21 +20,21 @@ export default function Quebec() {
   return (
     <div className="page">
       <main className={styles.quebec}>
-        <h2 className="page-title">{t("Pages.quebec", "Québec", pageLocale)}<Image src="/icon/region.svg" alt={t("Pages.idCards", "Driver's licenses & I.D. cards", pageLocale)} width={30} height={30} /></h2>
+        <h2 className="page-title">{t("Pages.quebec", "Québec", pageLocale)}<Image src="/icon/region.svg" alt={t("Pages.quebec", "Québec", pageLocale)} width={30} height={30} /></h2>
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
           <div className={styles.content}>
             <p>{t("Province.quebec", "This is a full list of pages specific to Québec", pageLocale)}:</p>
             <ul className="button-list">
-              {/* <li>
+              <li>
                 <Link href="/qc/name">{t("Pages.quebecNameChanges", "Québec name changes", pageLocale)}</Link>
-              </li> */}
+              </li>
               <li>
                 <Link href="/qc/resources">{t("Pages.quebecResources", "Québec resources", pageLocale)}</Link>
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ab", "mb", "on"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "mb", "on"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="qc" pageLocale={pageLocale} />

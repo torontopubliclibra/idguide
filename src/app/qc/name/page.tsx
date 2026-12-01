@@ -13,55 +13,39 @@ import JumpTo from '../../components/JumpTo';
 import SeeAlso from "../../components/SeeAlso";
 import SourcesList from '../../components/SourcesList';
 
-export default function AbName() {
-  
+export default function QcName() {
+
   const pageLocale = usePageLocale();
 
   useEffect(() => {
-    document.title = `${t("Pages.albertaNameChanges", "Alberta name changes", pageLocale)} | ${t("Site.name", "I.D. Guide", pageLocale)}`;
+    document.title = `${t("Pages.quebecNameChanges", "Québec name changes", pageLocale)} | ${t("Site.name", "I.D. Guide", pageLocale)}`;
   }, [pageLocale]);
 
   return (
     <div className="page">
       <main className={styles.name}>
-        <h2 className="page-title">{t("Pages.albertaNameChanges", "Alberta name changes", pageLocale)}<Image src="/icon/draft.svg" alt={t("Pages.nameChanges", "Name changes", pageLocale)} width={30} height={30} /></h2>
+        <h2 className="page-title">{t("Pages.quebecNameChanges", "Québec name changes", pageLocale)}<Image src="/icon/draft.svg" alt={t("Pages.nameChanges", "Name changes", pageLocale)} width={30} height={30} /></h2>
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
-          <JumpTo sections={["process", "requirements", "submitting", "sources"]} pageLocale={pageLocale} />
+          <JumpTo sections={["process", "adultSteps", "youthSteps", "importantConsiderations"]} pageLocale={pageLocale} />
           <h3 id='process'>{t("Subheadings.process", "Process", pageLocale)}</h3>
           {useRenderCopy()(copy["process"])}
 
-          <h3 id='requirements'>{t("Subheadings.requirements", "Requirements", pageLocale)}</h3>
+          <h3 id='adultSteps'>{t("Subheadings.adultSteps", "For adults (age 18 or older)", pageLocale)}</h3>
+          {useRenderCopy()(copy["adultSteps"])}
 
-          <h4>{t("Subheadings.informationYoullNeedToProvide", "Information you'll need to provide", pageLocale)}</h4>
-          {useRenderCopy()(copy["informationYoullNeedToProvide"])}
+          <h3 id='youthSteps'>{t("Subheadings.youthSteps", "For youth (age 14-17)", pageLocale)}</h3>
+          {useRenderCopy()(copy["youthSteps"])}
 
-          <h4>{t("Subheadings.previousIdentityDocuments", "Previous identity documents", pageLocale)}</h4>
-          {useRenderCopy()(copy["previousIdentityDocuments"])}
-
-          <h4>{t("Subheadings.commissioning", "Commissioning", pageLocale)}</h4>
-          {useRenderCopy()(copy["commissioning"])}
-
-          <h3 id='submitting'>{t("Subheadings.submitting", "Submitting your application", pageLocale)}</h3>
-
-          <h4>{t("Subheadings.inPerson", "In person", pageLocale)}</h4>
-          {useRenderCopy()(copy["inPerson"])}
-
-          <h4>{t("Subheadings.deliveryTime", "Delivery time", pageLocale)}</h4>
-          {useRenderCopy()(copy["deliveryTime"])}
-
-          <h4>{t("Subheadings.importantConsiderations", "Important considerations", pageLocale)}</h4>
+          <h3 id='importantConsiderations'>{t("Subheadings.importantConsiderations", "Important considerations", pageLocale)}</h3>
           {useRenderCopy()(copy["importantConsiderations"])}
-
-          <h4 id="reclaiming-indigenous-names">Reclaiming Indigenous names</h4>
-          {useRenderCopy()(copy["reclaimingIndigenousNames"])}
 
           <hr />
           <SourcesList sources={sources} />
-          <SeeAlso pages={["start", "ab/resources"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "qc/resources"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
-        <LastUpdated page="ab/name" pageLocale={pageLocale} />
+        <LastUpdated page="qc/name" pageLocale={pageLocale} />
       </main>
     </div>
   );

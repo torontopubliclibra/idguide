@@ -32,27 +32,27 @@ export default function Guides() {
               </li>
               <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
                 For further assistance with Ontario birth certificates check out our <Link href="/on/resources" >
-                  Ontario Resources
+                  Ontario resources
                 </Link>.
               </li>
             </ul>
             <p>
               <small>{t("Site.workInProgress", "We're working to add full support for more provinces and territories. Check back soon for expanded support across Canada.", pageLocale)}</small>
             </p>
-            <hr style={{ marginTop: '1.5rem' }} />
+            <hr style={{ marginTop: '2.5rem', marginBottom: '2rem' }} />
             <ul style={{ marginTop: '1.5rem', lineHeight: '2rem', fontSize: '1.1rem' }}>
               <li>
                 For assistance with Alberta birth certificates check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
                   Skipping Stone&apos;s Trans I.D. Alberta Guide (3rd edition, Feb 2023)
                 </a> and our <Link href="/ab/resources" >
-                  Alberta Resources
+                  Alberta resources
                 </Link>.
               </li>
               <li>
                 For assistance with British Columbia birth certificates check out <a href="https://www.transcarebc.ca/explore-transition/id-change" target="_blank" rel="noreferrer">
                   Trans Care BC&apos;s I.D. Change Guide
                 </a> and our <Link href="/bc/resources" >
-                  British Columbia Resources
+                  British Columbia resources
                 </Link>.
               </li>
             </ul>

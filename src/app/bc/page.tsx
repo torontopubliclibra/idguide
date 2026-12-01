@@ -29,6 +29,11 @@ export default function BritishColumbia() {
               <li>
                 <Link href="/bc/resources">{t("Pages.britishColumbiaResources", "British Columbia resources", pageLocale)}</Link>
               </li>
+              <li className="sub-item">
+                For assistance with British Columbia name changes and birth certificates, also check out <a href="https://www.transcarebc.ca/explore-transition/id-change" target="_blank" rel="noreferrer">
+                  Trans Care BC&apos;s I.D. Change Guide
+                </a>.
+              </li>
             </ul>
           </div>
           <SeeAlso pages={["start", "guides", "resources", "ab", "mb", "on"]} pageLocale={pageLocale} />

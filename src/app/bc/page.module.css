@@ -26,7 +26,7 @@
   color: var(--black);
 }
 
-.britishColumbia .content ul li:hover {
+.britishColumbia .content ul li a:hover {
   color: var(--dark3);
 }
 

@@ -153,7 +153,7 @@
                     "name": "Rainbow Resource Centre",
                     "url": "https://rainbowresourcecentre.org/",
                     "description": [
-                        "I.D. clinics",
+                        "I.D. changes",
                         "Support programs",
                         "Drop-ins"
                     ]
@@ -182,7 +182,7 @@
             "name": "I.D. Guide Workshops",
             "url": "/workshops",
             "description": [
-                "I.D. clinics"
+                "I.D. changes"
             ]
         },
         {
@@ -435,8 +435,38 @@
             ]
         },
         {
+            "name": "Juritrans Directory of Commissioners for Oaths",
+            "url": "https://juritrans.ca/qc/en/list-of-commissioners-for-oaths/",
+            "description": [
+                "I.D. changes",
+                "Legal services"
+            ]
+        },
+        {
+            "name": "Juritrans Virtual I.D. Clinics",
+            "url": "https://juritrans.ca/qc/en/virtual-id-clinic/",
+            "description": [
+                "I.D. changes",
+                "Legal services"
+            ]
+        },
+        {
             "region": "Montreal",
             "id": "montreal",
+            "resources": [
+                {
+                    "name": "Juritrans In-Person I.D. Clinics",
+                    "url": "https://juritrans.ca/qc/en/in-person-trans-id-clinic/",
+                    "description": [
+                        "I.D. changes",
+                        "Legal services"
+                    ]
+                }
+            ]
+        },
+        {
+            "region": "Québec",
+            "id": "quebec",
             "resources": [
                 {
                     "name": "Juritrans In-Person I.D. Clinics",

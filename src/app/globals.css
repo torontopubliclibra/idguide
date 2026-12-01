@@ -144,7 +144,7 @@ button,
   margin-left: 1.5rem !important;
 }
 
-.button-list li:hover {
+.button-list li a:hover {
   color: var(--dark3);
 }
 
@@ -328,8 +328,15 @@ body.text-mode .mapSection {
 body.text-mode .button-list li a {
   background: var(--white) !important;
   color: var(--black) !important;
-  border: solid var(--black) 2px !important;
   border-width: 1px 2px 2px 1px !important;
+}
+
+body.text-mode .filter-active {
+  background: var(--black) !important;
+}
+
+body.text-mode h3 {
+  margin-top: 1.5rem !important;
 }
 
 body.text-mode .button-list li a img {

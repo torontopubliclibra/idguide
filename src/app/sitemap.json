@@ -75,7 +75,8 @@
     "children": [
       "ab/name",
       "mb/name",
-      "on/name"
+      "on/name",
+      "qc/name"
     ]
   },
   {
@@ -120,7 +121,7 @@
     "page": "on",
     "priority": 0.7,
     "changefreq": "monthly",
-    "lastUpdated": "2026-01-26",
+    "lastUpdated": "2026-12-01",
     "labelKey": "Pages.ontario",
     "isSection": false,
     "seoInclude": true
@@ -207,8 +208,18 @@
     "page": "qc",
     "priority": 0.7,
     "changefreq": "monthly",
-    "lastUpdated": "2026-06-12",
+    "lastUpdated": "2026-12-01",
     "labelKey": "Pages.quebec",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "qc/name",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-01",
+    "labelKey": "Pages.quebecNameChanges",
+    "parent": "name",
     "isSection": false,
     "seoInclude": true
   },
@@ -257,7 +268,7 @@
     "priority": 0.7,
     "changefreq": "monthly",
     "lastUpdated": "2026-10-12",
-    "labelKey": "Pages.canadaWideResources",
+    "labelKey": "Pages.resources",
     "isSection": true,
     "children": [
       "ab/resources",
@@ -304,7 +315,7 @@
     "priority": 0.6,
     "changefreq": "monthly",
     "lastUpdated": "2026-08-04",
-    "labelKey": "Pages.saskatchewanResources",
+    "labelKey": "Pages.skResources",
     "parent": "resources",
     "isSection": false,
     "seoInclude": true
@@ -323,7 +334,7 @@
     "page": "qc/resources",
     "priority": 0.6,
     "changefreq": "monthly",
-    "lastUpdated": "2026-08-04",
+    "lastUpdated": "2026-12-01",
     "labelKey": "Pages.quebecResources",
     "parent": "resources",
     "isSection": false,

@@ -23,7 +23,7 @@
   margin: 0;
 }
 
-.manitoba .content ul li:hover {
+.manitoba .content ul li a:hover {
   color: var(--dark3);
 }
 

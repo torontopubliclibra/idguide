@@ -47,7 +47,7 @@ export default function Home({ locale }: HomeProps) {
     [Provinces.ON]: "/on",
     [Provinces.MB]: "/mb",
     [Provinces.AB]: "/ab",
-    [Provinces.QC]: "/qc/resources",
+    [Provinces.QC]: "/qc",
     [Provinces.BC]: "/bc/resources",
     [Provinces.SK]: "/sk/resources",
   };
@@ -83,7 +83,7 @@ export default function Home({ locale }: HomeProps) {
         onHoverColor: "#f4f2f9c8",
       },
       [Provinces.QC]: {
-        fillColor: "#abbfa2",
+        fillColor: "#bda2bf",
         onHoverColor: "#f4f2f9c8",
       },
       [Provinces.BC]: {

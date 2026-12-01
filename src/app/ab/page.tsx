@@ -20,7 +20,7 @@ export default function Alberta() {
   return (
     <div className="page">
       <main className={styles.alberta}>
-        <h2 className="page-title">{t("Pages.alberta", "Alberta", pageLocale)}<Image src="/icon/region.svg" alt={t("Pages.idCards", "Driver's licenses & I.D. cards", pageLocale)} width={30} height={30} /></h2>
+        <h2 className="page-title">{t("Pages.alberta", "Alberta", pageLocale)}<Image src="/icon/region.svg" alt={t("Pages.alberta", "Alberta", pageLocale)} width={30} height={30} /></h2>
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
           <div className={styles.content}>
@@ -30,7 +30,7 @@ export default function Alberta() {
                 <Link href="/ab/name">{t("Pages.albertaNameChanges", "Alberta name changes", pageLocale)}</Link>
               </li>
               <li className="sub-item">
-                For further assistance with Alberta name changes check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
+                For further assistance with Alberta name changes, also check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
                   Skipping Stone&apos;s Trans I.D. Alberta Guide (3rd edition, Feb 2023)
                 </a>.
               </li>
