@@ -1,0 +1,41 @@
+.quebec {
+  width: 100%;
+}
+
+.quebec .main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--semiwhite);
+  color: var(--black);
+  font-size: 1.15rem;
+  padding: 50px;
+  padding-bottom: 30px;
+  max-width: 1500px;
+  width: 100%;
+}
+
+.quebec .content ul:last-of-type {
+  margin-bottom: 0;
+}
+
+.quebec .content ul li {
+  margin: 0;
+  font-size: 1.15rem;
+  transition: all 0.3s;
+  color: var(--black);
+}
+
+.quebec .content ul li a:hover {
+  color: var(--dark3);
+}
+
+@media (max-width: 1200px) {
+  .quebec {
+    padding-top: 20px;
+  }
+
+  .quebec .main {
+    padding: 30px;
+  }
+}

@@ -49,6 +49,17 @@ export default function Name() {
                 </Link>.
               </li>
             </ul>
+            <h3>Nova Scotia</h3>
+            <ul style={{ margin: '1.5rem 0' }}>
+              <li>
+                <Link href="/ns/name">{t("Pages.novaScotiaNameChanges", "Nova Scotia name changes", pageLocale)}</Link>
+              </li>
+              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Nova Scotia name changes, also check out our <Link href="/ns/resources" >
+                  Nova Scotia resources
+                </Link>.
+              </li>
+            </ul>
             <h3>Ontario</h3>
             <ul style={{ margin: '1.5rem 0' }}>
               <li>

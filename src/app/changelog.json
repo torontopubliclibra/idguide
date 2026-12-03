@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.4.1",
+    "date": "2026-12-03",
+    "changes": [
+      "Improved Québec name change support, and added Nova Scotia name change support"
+    ]
+  },
+  {
     "version": "1.4",
     "date": "2026-12-01",
     "changes": [

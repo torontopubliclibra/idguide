@@ -9,7 +9,7 @@ import { t } from "../lib/i18n";
 import SeeAlso from "../components/SeeAlso";
 
 type Goal = "name" | "gender" | "both" | null;
-type Province = "alberta" | "manitoba" | "ontario" | "other" | null;
+type Province = "alberta" | "manitoba" | "ontario" | "novaScotia" | "quebec" | "other" | null;
 type CitizenshipStatus = "citizen" | "pr" | null;
 type Birthplace = "ontario" | "other" | null;
 
@@ -79,6 +79,8 @@ function buildActionPlan(selections: StartSelections, pageLocale: string): Actio
   const isOntario = selections.province === "ontario";
   const isAlberta = selections.province === "alberta";
   const isManitoba = selections.province === "manitoba";
+  const isNovaScotia = selections.province === "novaScotia";
+  const isQuebec = selections.province === "quebec";
   const isCitizen = selections.status === "citizen";
   const isPR = selections.status === "pr";
   const isOntarioBorn = selections.birthplace === "ontario";
@@ -86,12 +88,14 @@ function buildActionPlan(selections: StartSelections, pageLocale: string): Actio
   const actions: ActionItem[] = [];
 
   if (name) {
-    if (!isOntario && !isAlberta && !isManitoba) {
+    if (!isOntario && !isAlberta && !isManitoba && !isNovaScotia && !isQuebec) {
       actions.push({ href: "/name", label: t("StartPage.action.changeLegalName", undefined, pageLocale) });
     }
     if (isOntario) actions.push({ href: "/on/name", label: t("StartPage.action.changeLegalNameOntario", undefined, pageLocale) });
     if (isAlberta) actions.push({ href: "/ab/name", label: t("StartPage.action.changeLegalNameAlberta", undefined, pageLocale) });
     if (isManitoba) actions.push({ href: "/mb/name", label: t("StartPage.action.changeLegalNameManitoba", undefined, pageLocale) });
+    if (isNovaScotia) actions.push({ href: "/ns/name", label: t("StartPage.action.changeLegalNameNovaScotia", undefined, pageLocale) });
+    if (isQuebec) actions.push({ href: "/qc/name", label: t("StartPage.action.changeLegalNameQuebec", undefined, pageLocale) });
   }
 
   if (gender && isCitizen) {
@@ -251,9 +255,11 @@ export default function Start() {
   ];
 
   const provinceOptions: ChoiceOption<Exclude<Province, null>>[] = [
-    { id: "province-ontario", value: "ontario", label: t("Site.ontario", "Ontario", pageLocale) },
-    { id: "province-manitoba", value: "manitoba", label: t("Site.manitoba", "Manitoba", pageLocale) },
     { id: "province-alberta", value: "alberta", label: t("Site.alberta", "Alberta", pageLocale) },
+    { id: "province-manitoba", value: "manitoba", label: t("Site.manitoba", "Manitoba", pageLocale) },
+    { id: "province-novaScotia", value: "novaScotia", label: t("Site.novaScotia", "Nova Scotia", pageLocale) },
+    { id: "province-ontario", value: "ontario", label: t("Site.ontario", "Ontario", pageLocale) },
+    { id: "province-quebec", value: "quebec", label: t("Site.quebec", "Québec", pageLocale) },
     { id: "province-other", value: "other", label: t("StartPage.otherProvinceTerritory", "Another province or territory", pageLocale) },
   ];
 

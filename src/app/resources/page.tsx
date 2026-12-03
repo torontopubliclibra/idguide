@@ -55,6 +55,9 @@ export default function Resources() {
               <Link href="/mb/resources">{t("ResourcesPage.mb", "Manitoba resources", pageLocale)}</Link>
             </li>
             <li>
+              <Link href="/ns/resources">{t("ResourcesPage.ns", "Nova Scotia resources", pageLocale)}</Link>
+            </li>
+            <li>
               <Link href="/on/resources">{t("ResourcesPage.on", "Ontario resources", pageLocale)}</Link>
             </li>
             <li>

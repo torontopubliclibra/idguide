@@ -39,7 +39,7 @@ export default function Alberta() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "mb", "on"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "bc", "sk"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="ab" pageLocale={pageLocale} />

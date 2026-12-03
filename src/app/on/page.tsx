@@ -41,7 +41,7 @@ export default function Ontario() {
               ))}
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ab", "mb"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "mb", "qc"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="on" pageLocale={pageLocale} />

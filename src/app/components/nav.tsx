@@ -68,6 +68,9 @@ export default function Nav(props: { mobileOpen: boolean, closeMobileNav: () => 
                             <Link href="/mb/resources">{t("Pages.mbResources", "Manitoba resources", locale)}</Link>
                         </li>
                         <li>
+                            <Link href="/ns/resources">{t("Pages.nsResources", "Nova Scotia resources", locale)}</Link>
+                        </li>
+                        <li>
                             <Link href="/on/resources">{t("Pages.onResources", "Ontario resources", locale)}</Link>
                         </li>
                         <li>

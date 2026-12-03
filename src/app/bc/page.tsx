@@ -36,7 +36,7 @@ export default function BritishColumbia() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ab", "mb", "on"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "ab", "sk"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="bc" pageLocale={pageLocale} />

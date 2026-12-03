@@ -48,6 +48,7 @@ export default function Home({ locale }: HomeProps) {
     [Provinces.MB]: "/mb",
     [Provinces.AB]: "/ab",
     [Provinces.QC]: "/qc",
+    [Provinces.NS]: "/ns",
     [Provinces.BC]: "/bc/resources",
     [Provinces.SK]: "/sk/resources",
   };
@@ -64,6 +65,7 @@ export default function Home({ locale }: HomeProps) {
     { href: "/bc", label: "British Columbia" },
     { href: "/sk", label: "Saskatchewan" },
     { href: "/mb", label: "Manitoba" },
+    { href: "/ns", label: "Nova Scotia" },
     { href: "/on", label: "Ontario" },
     { href: "/qc", label: "Québec" },
   ];
@@ -85,6 +87,10 @@ export default function Home({ locale }: HomeProps) {
       [Provinces.QC]: {
         fillColor: "#bda2bf",
         onHoverColor: "#f4f2f9c8",
+      },
+      [Provinces.NS]: {
+        fillColor: "#bda2bf",
+        onHoverColor: "#f4f2f9c8"
       },
       [Provinces.BC]: {
         fillColor: "#abbfa2",
@@ -111,10 +117,6 @@ export default function Home({ locale }: HomeProps) {
         onHoverColor: "#1b1b1ee4"
       },
       [Provinces.NB]: {
-        fillColor: "#1b1b1ee4",
-        onHoverColor: "#1b1b1ee4"
-      },
-      [Provinces.NS]: {
         fillColor: "#1b1b1ee4",
         onHoverColor: "#1b1b1ee4"
       },

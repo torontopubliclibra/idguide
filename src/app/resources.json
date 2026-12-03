@@ -177,6 +177,31 @@
             ]
         }
     ],
+    "nsResources": [
+        {
+            "name": "Nova Scotia Human Rights Commission",
+            "url": "https://humanrights.novascotia.ca/",
+            "description": [
+                "Advocacy",
+                "Legal information"
+            ]
+        },
+        {
+            "name": "Trans+ Rights Advocacy Nova Scotia (T.R.A.N.S.)",
+            "url": "https://www.transadvocacyns.com",
+            "description": [
+                "Peer support",
+                "Advocacy"
+            ]
+        },
+        {
+            "name": "Dalhousie Legal Aid Service",
+            "url": "https://www.dal.ca/faculty/law/dlas/contact-us.html",
+            "description": [
+                "Legal services"
+            ]
+        }
+    ],
     "onResources": [
         {
             "name": "I.D. Guide Workshops",
@@ -405,10 +430,11 @@
     ],
     "skResources": [
         {
-            "name": "Connect Fund",
-            "url": "https://www.connectfund.org/",
+            "name": "Saskatchewan Human Rights Commission",
+            "url": "https://saskhrc.ca/",
             "description": [
-                "Medical funding"
+                "Advocacy",
+                "Legal information"
             ]
         },
         {

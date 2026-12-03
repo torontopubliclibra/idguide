@@ -34,7 +34,7 @@ export default function Manitoba() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ab", "on"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "sk", "on"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="mb" pageLocale={pageLocale} />

@@ -76,7 +76,8 @@
       "ab/name",
       "mb/name",
       "on/name",
-      "qc/name"
+      "qc/name",
+      "ns/name"
     ]
   },
   {
@@ -85,6 +86,24 @@
     "changefreq": "monthly",
     "lastUpdated": "2026-01-26",
     "labelKey": "Pages.alberta",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "bc",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-08-04",
+    "labelKey": "Pages.bc",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "sk",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-08-04",
+    "labelKey": "Pages.sk",
     "isSection": false,
     "seoInclude": true
   },
@@ -208,7 +227,7 @@
     "page": "qc",
     "priority": 0.7,
     "changefreq": "monthly",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-03",
     "labelKey": "Pages.quebec",
     "isSection": false,
     "seoInclude": true
@@ -217,8 +236,27 @@
     "page": "qc/name",
     "priority": 0.7,
     "changefreq": "monthly",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-03",
     "labelKey": "Pages.quebecNameChanges",
+    "parent": "name",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "ns",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.novaScotia",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "ns/name",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.novaScotiaNameChanges",
     "parent": "name",
     "isSection": false,
     "seoInclude": true
@@ -275,6 +313,7 @@
       "bc/resources",
       "sk/resources",
       "mb/resources",
+      "ns/resources",
       "on/resources",
       "qc/resources"
     ],
@@ -306,6 +345,16 @@
     "changefreq": "monthly",
     "lastUpdated": "2026-10-12",
     "labelKey": "Pages.manitobaResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "ns/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.novaScotiaResources",
     "parent": "resources",
     "isSection": false,
     "seoInclude": true
