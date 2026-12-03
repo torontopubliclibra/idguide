@@ -65,7 +65,7 @@ export default function Home({ locale }: HomeProps) {
     { href: "/sk", label: "Saskatchewan" },
     { href: "/mb", label: "Manitoba" },
     { href: "/on", label: "Ontario" },
-    { href: "/qc", label: "Quebec" },
+    { href: "/qc", label: "Québec" },
   ];
 
   const customizeProvince = (): { [key in Provinces]?: ProvinceCustomizations } => {

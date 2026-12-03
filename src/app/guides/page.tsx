@@ -26,13 +26,20 @@ export default function Guides() {
         <div className={`main ${styles.main}`}>
           <p>{t("GuidesPage.intro", "This is a full list of our guides to legal name changes, birth certificate updates, health card updates, and more across different provinces and Canada-wide.", pageLocale)}</p>
           <JumpTo pageLocale={pageLocale} sections={["alberta", "manitoba", "ontario", "canada-wide"]} />
-          <div>
+          <div className={styles.content}>
             <Link href="/ab" style={{ textDecoration: 'none' }}>
               <h3 id="alberta">{t("Site.alberta", "Alberta", pageLocale)}</h3>
             </Link>
             <ul style={{ marginBottom: '2rem' }}>
               <li>
                 <Link href="/ab/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
+              </li>
+              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Alberta name changes, also check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
+                  Skipping Stone&apos;s Trans I.D. Alberta Guide (3rd edition, Feb 2023)
+                </a> and our <Link href="/ab/resources" >
+                  Alberta resources
+                </Link>.
               </li>
             </ul>
             <Link href="/mb" style={{ textDecoration: 'none' }}>
@@ -42,6 +49,11 @@ export default function Guides() {
               <li>
                 <Link href="/mb/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
               </li>
+              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Manitoba name changes, also check out our <Link href="/mb/resources" >
+                  Manitoba resources
+                </Link>.
+              </li>
             </ul>
             <Link href="/on" style={{ textDecoration: 'none' }}>
               <h3 id="ontario">{t("Site.ontario", "Ontario", pageLocale)}</h3>
@@ -49,6 +61,11 @@ export default function Guides() {
             <ul style={{ marginBottom: '2rem' }}>
               <li>
                 <Link href="/on/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
+              </li>
+              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Ontario name changes, also check out our <Link href="/on/resources" >
+                  Ontario resources
+                </Link>.
               </li>
               <li>
                 <Link href="/on/birth">{t("GuidesPage.birthCertificateUpdates", "Birth certificate updates", pageLocale)}</Link>
@@ -58,6 +75,19 @@ export default function Guides() {
               </li>
               <li>
                 <Link href="/on/id">{t("GuidesPage.idCardUpdates", "ID card updates", pageLocale)}</Link>
+              </li>
+            </ul>
+            <Link href="/qc" style={{ textDecoration: 'none' }}>
+              <h3 id="quebec">{t("Site.quebec", "Québec", pageLocale)}</h3>
+            </Link>
+            <ul style={{ marginBottom: '2rem' }}>
+              <li>
+                <Link href="/qc/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
+              </li>
+              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Québec name changes, also check out our <Link href="/qc/resources" >
+                  Québec resources
+                </Link>.
               </li>
             </ul>
             <h3 id="canada-wide">{t("Site.canadaWide", "Canada-wide", pageLocale)}</h3>
@@ -76,6 +106,16 @@ export default function Guides() {
               </li>
             </ul>
           </div>
+          <hr style={{ margin: '0', marginBottom: '-0.5rem' }} />
+          <ul style={{ lineHeight: '2rem', fontSize: '1.1rem' }}>
+            <li>
+              For assistance with British Columbia name changes, check out <a href="https://www.transcarebc.ca/explore-transition/id-change" target="_blank" rel="noreferrer">
+                Trans Care BC&apos;s I.D. Change Guide
+              </a> and our <Link href="/bc/resources" >
+                British Columbia resources
+              </Link>.
+            </li>
+          </ul>
           <SeeAlso pages={["start", "resources", "downloads"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
