@@ -335,7 +335,7 @@
       "nb/resources",
       "on/resources",
       "qc/resources",
-      "yk/resources"
+      "yt/resources"
     ],
     "seoInclude": true
   },
@@ -420,7 +420,7 @@
     "seoInclude": true
   },
   {
-    "page": "yk/resources",
+    "page": "yt/resources",
     "priority": 0.6,
     "changefreq": "monthly",
     "lastUpdated": "2026-12-03",
