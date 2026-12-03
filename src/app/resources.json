@@ -200,6 +200,20 @@
             "description": [
                 "Legal services"
             ]
+        },
+        {
+            "region": "Halifax",
+            "id": "halifax",
+            "resources": [
+                {
+                    "name": "Trans+ Rights Advocacy Nova Scotia (T.R.A.N.S.)",
+                    "url": "https://www.transadvocacyns.com",
+                    "description": [
+                        "Peer support",
+                        "Advocacy"
+                    ]
+                }
+            ]
         }
     ],
     "onResources": [
