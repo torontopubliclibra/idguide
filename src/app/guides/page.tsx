@@ -30,12 +30,12 @@ export default function Guides() {
             <Link href="/ab" style={{ textDecoration: 'none' }}>
               <h3 id="alberta">{t("Site.alberta", "Alberta", pageLocale)}</h3>
             </Link>
-            <ul style={{ marginBottom: '2rem' }}>
+            <ul style={{ marginBottom: '2rem', lineHeight: '2rem' }}>
               <li>
                 <Link href="/ab/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
               </li>
-              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
-                For further assistance with Alberta name changes, also check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
+              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
+                For further assistance with Alberta name changes, health cards, birth certificates, and driver&apos;s licenses and I.D. cards, also check out <a href="/download/Trans+ID+Alberta+(third+edition).pdf" target="_blank" rel="noreferrer">
                   Skipping Stone&apos;s Trans I.D. Alberta Guide (3rd edition, Feb 2023)
                 </a> and our <Link href="/ab/resources" >
                   Alberta resources
@@ -45,11 +45,11 @@ export default function Guides() {
             <Link href="/mb" style={{ textDecoration: 'none' }}>
               <h3 id="manitoba">{t("Site.manitoba", "Manitoba", pageLocale)}</h3>
             </Link>
-            <ul style={{ marginBottom: '2rem' }}>
+            <ul style={{ marginBottom: '2rem', lineHeight: '2rem' }}>
               <li>
                 <Link href="/mb/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
               </li>
-              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
                 For further assistance with Manitoba name changes, also check out our <Link href="/mb/resources" >
                   Manitoba resources
                 </Link>.
@@ -58,11 +58,11 @@ export default function Guides() {
             <Link href="/on" style={{ textDecoration: 'none' }}>
               <h3 id="ontario">{t("Site.ontario", "Ontario", pageLocale)}</h3>
             </Link>
-            <ul style={{ marginBottom: '2rem' }}>
+            <ul style={{ marginBottom: '2rem', lineHeight: '2rem' }}>
               <li>
                 <Link href="/on/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
               </li>
-              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
                 For further assistance with Ontario name changes, also check out our <Link href="/on/resources" >
                   Ontario resources
                 </Link>.
@@ -80,11 +80,11 @@ export default function Guides() {
             <Link href="/qc" style={{ textDecoration: 'none' }}>
               <h3 id="quebec">{t("Site.quebec", "Québec", pageLocale)}</h3>
             </Link>
-            <ul style={{ marginBottom: '2rem' }}>
+            <ul style={{ marginBottom: '2rem', lineHeight: '2rem' }}>
               <li>
                 <Link href="/qc/name">{t("GuidesPage.legalNameChanges", "Legal name changes", pageLocale)}</Link>
               </li>
-              <li style={{ marginTop: '1.5rem', marginBottom: '1.5rem', marginLeft: '1.5rem', textDecoration: "none" }}>
+              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
                 For further assistance with Québec name changes, also check out our <Link href="/qc/resources" >
                   Québec resources
                 </Link>.
@@ -109,7 +109,7 @@ export default function Guides() {
           <hr style={{ margin: '0', marginBottom: '-0.5rem' }} />
           <ul style={{ lineHeight: '2rem', fontSize: '1.1rem' }}>
             <li>
-              For assistance with British Columbia name changes, check out <a href="https://www.transcarebc.ca/explore-transition/id-change" target="_blank" rel="noreferrer">
+              For assistance with British Columbia name changes, health cards, birth certificates, and driver&apos;s licenses and I.D. cards, check out <a href="https://www.transcarebc.ca/explore-transition/id-change" target="_blank" rel="noreferrer">
                 Trans Care BC&apos;s I.D. Change Guide
               </a> and our <Link href="/bc/resources" >
                 British Columbia resources
