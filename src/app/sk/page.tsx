@@ -31,7 +31,7 @@ export default function Saskatchewan() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ab", "bc", "mb"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "ab", "mb"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="sk" pageLocale={pageLocale} />

@@ -49,8 +49,10 @@ export default function Home({ locale }: HomeProps) {
     [Provinces.AB]: "/ab",
     [Provinces.QC]: "/qc",
     [Provinces.NS]: "/ns",
-    [Provinces.BC]: "/bc/resources",
-    [Provinces.SK]: "/sk/resources",
+    [Provinces.NB]: "/nb",
+    [Provinces.BC]: "/bc",
+    [Provinces.SK]: "/sk",
+    [Provinces.YT]: "/yt",
   };
 
   const mapClickHandler = (province: Provinces): void => {
@@ -66,8 +68,10 @@ export default function Home({ locale }: HomeProps) {
     { href: "/sk", label: "Saskatchewan" },
     { href: "/mb", label: "Manitoba" },
     { href: "/ns", label: "Nova Scotia" },
+    { href: "/nb", label: "New Brunswick" },
     { href: "/on", label: "Ontario" },
     { href: "/qc", label: "Québec" },
+    { href: "/yt", label: "Yukon" },
   ];
 
   const customizeProvince = (): { [key in Provinces]?: ProvinceCustomizations } => {
@@ -100,6 +104,14 @@ export default function Home({ locale }: HomeProps) {
         fillColor: "#abbfa2",
         onHoverColor: "#f4f2f9c8",
       },
+      [Provinces.YT]: {
+        fillColor: "#abbfa2",
+        onHoverColor: "#f4f2f9c8"
+      },
+      [Provinces.NB]: {
+        fillColor: "#abbfa2",
+        onHoverColor: "#f4f2f9c8"
+      },
       [Provinces.NT]: {
         fillColor: "#1b1b1ee4",
         onHoverColor: "#1b1b1ee4"
@@ -108,15 +120,7 @@ export default function Home({ locale }: HomeProps) {
         fillColor: "#1b1b1ee4",
         onHoverColor: "#1b1b1ee4"
       },
-      [Provinces.YT]: {
-        fillColor: "#1b1b1ee4",
-        onHoverColor: "#1b1b1ee4"
-      },
       [Provinces.PE]: {
-        fillColor: "#1b1b1ee4",
-        onHoverColor: "#1b1b1ee4"
-      },
-      [Provinces.NB]: {
         fillColor: "#1b1b1ee4",
         onHoverColor: "#1b1b1ee4"
       },

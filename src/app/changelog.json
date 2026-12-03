@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.4.2",
+    "date": "2026-12-03",
+    "changes": [
+      "General improvements to all resources pages, and added Yukon and New Brunswick resources"
+    ]
+  },
+  {
     "version": "1.4.1",
     "date": "2026-12-03",
     "changes": [

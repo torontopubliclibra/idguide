@@ -255,6 +255,8 @@ a.secondary {
 :global(.canada-map .prov-QC),
 :global(.canada-map .prov-NS),
 :global(.canada-map .prov-BC),
+:global(.canada-map .prov-YT),
+:global(.canada-map .prov-NB),
 :global(.canada-map .prov-SK) {
   cursor: pointer;
   transform-box: fill-box;

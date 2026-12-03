@@ -183,6 +183,7 @@
             "url": "https://humanrights.novascotia.ca/",
             "description": [
                 "Advocacy",
+                "Legal services",
                 "Legal information"
             ]
         },
@@ -208,6 +209,57 @@
                 {
                     "name": "Trans+ Rights Advocacy Nova Scotia (T.R.A.N.S.)",
                     "url": "https://www.transadvocacyns.com",
+                    "description": [
+                        "Peer support",
+                        "Advocacy"
+                    ]
+                }
+            ]
+        }
+    ],
+    "nbResources": [
+        {
+            "name": "New Brunswick Human Rights Commission",
+            "url": "https://www2.gnb.ca/content/gnb/en/contacts/dept_renderer.6123.html",
+            "description": [
+                "Advocacy",
+                "Legal services",
+                "Legal information"
+            ]
+        }
+    ],
+    "ytResources": [
+        {
+            "name": "Yukon Human Rights Commission",
+            "url": "https://yukonhumanrights.ca/",
+            "description": [
+                "Advocacy",
+                "Legal services",
+                "Legal information"
+            ]
+        },
+        {
+            "name": "Queer Yukon",
+            "url": "https://www.queeryukon.com/",
+            "description": [
+                "Peer support",
+                "Advocacy"
+            ]
+        },
+        {
+            "name": "Yukon Public Legal Education Association (YPLEA)",
+            "url": "https://yplea.com/",
+            "description": [
+                "Legal information"
+            ]
+        },
+        {
+            "region": "Whitehorse",
+            "id": "whitehorse",
+            "resources": [
+                {
+                    "name": "Queer Yukon",
+                    "url": "https://www.queeryukon.com/",
                     "description": [
                         "Peer support",
                         "Advocacy"

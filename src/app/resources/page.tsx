@@ -65,6 +65,8 @@ export default function Resources() {
             </li>
             <li>
               <Link href="/sk/resources">{t("ResourcesPage.sk", "Saskatchewan resources", pageLocale)}</Link>
+            </li><li>
+              <Link href="/yt/resources">{t("ResourcesPage.yt", "Yukon resources", pageLocale)}</Link>
             </li>
           </ul>
           <br />

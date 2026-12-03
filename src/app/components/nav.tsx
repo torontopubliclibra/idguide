@@ -68,6 +68,9 @@ export default function Nav(props: { mobileOpen: boolean, closeMobileNav: () => 
                             <Link href="/mb/resources">{t("Pages.mbResources", "Manitoba resources", locale)}</Link>
                         </li>
                         <li>
+                            <Link href="/nb/resources">{t("Pages.nbResources", "New Brunswick resources", locale)}</Link>
+                        </li>
+                        <li>
                             <Link href="/ns/resources">{t("Pages.nsResources", "Nova Scotia resources", locale)}</Link>
                         </li>
                         <li>
@@ -78,6 +81,9 @@ export default function Nav(props: { mobileOpen: boolean, closeMobileNav: () => 
                         </li>
                         <li>
                             <Link href="/sk/resources">{t("Pages.skResources", "Saskatchewan resources", locale)}</Link>
+                        </li>
+                        <li>
+                            <Link href="/yt/resources">{t("Pages.ytResources", "Yukon resources", locale)}</Link>
                         </li>
                     </ul>
                 </li>

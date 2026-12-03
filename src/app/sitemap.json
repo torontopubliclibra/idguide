@@ -102,7 +102,7 @@
     "page": "sk",
     "priority": 0.7,
     "changefreq": "monthly",
-    "lastUpdated": "2026-08-04",
+    "lastUpdated": "2026-12-03",
     "labelKey": "Pages.sk",
     "isSection": false,
     "seoInclude": true
@@ -243,6 +243,24 @@
     "seoInclude": true
   },
   {
+    "page": "nb",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.newBrunswick",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "yt",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.yt",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
     "page": "ns",
     "priority": 0.7,
     "changefreq": "monthly",
@@ -314,8 +332,10 @@
       "sk/resources",
       "mb/resources",
       "ns/resources",
+      "nb/resources",
       "on/resources",
-      "qc/resources"
+      "qc/resources",
+      "yk/resources"
     ],
     "seoInclude": true
   },
@@ -360,10 +380,20 @@
     "seoInclude": true
   },
   {
+    "page": "nb/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.newBrunswickResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
     "page": "sk/resources",
     "priority": 0.6,
     "changefreq": "monthly",
-    "lastUpdated": "2026-08-04",
+    "lastUpdated": "2026-12-03",
     "labelKey": "Pages.skResources",
     "parent": "resources",
     "isSection": false,
@@ -383,8 +413,18 @@
     "page": "qc/resources",
     "priority": 0.6,
     "changefreq": "monthly",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-03",
     "labelKey": "Pages.quebecResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "yk/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.yukonResources",
     "parent": "resources",
     "isSection": false,
     "seoInclude": true

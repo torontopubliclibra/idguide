@@ -47,7 +47,7 @@ export default function NsResources() {
           <p className={styles.intro}>
             {t("ResourcesPage.novaScotiaIntro", "This table lists organizations offering trans I.D. clinics, legal support, healthcare, peer groups, and other resources for 2SLGBTQ+ people in Nova Scotia.", pageLocale)}
           </p>
-          <JumpTo pageLocale={pageLocale} sections={["Province-wide", "Montreal"]} />
+          <JumpTo pageLocale={pageLocale} sections={["Province-wide", "Halifax"]} />
           <ResourceTagFilters tags={availableTags} pageLocale={pageLocale} activeTag={activeTag} onTagChange={setActiveTag} />
           <h3 id="province-wide">{t("Subheadings.provinceWide", "Province-wide", pageLocale)}</h3>
           <ResourceList
@@ -65,7 +65,7 @@ export default function NsResources() {
             onTagChange={setActiveTag}
           />
           <p>{t("ResourcesPage.suggestion", "If you have a suggestion for a resource to add, or you spot an error, please", pageLocale)} <Link href="mailto:contact@idguide.ca">{t("ResourcesPage.contactUs", "contact us", pageLocale)}</Link>. {t("Disclaimers.disclaimer-4", "Your feedback helps keep this resource accurate and useful for everyone.", pageLocale)}</p>
-          <SeeAlso pages={["start", "ab/resources", "mb/resources", "on/resources", "resources"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "nb/resources", "resources"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="ns/resources" pageLocale={pageLocale} />
