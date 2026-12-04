@@ -45,7 +45,7 @@ export default function YkResources() {
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
           <p className={styles.intro}>
-            {t("ResourcesPage.yukonIntro", "This table lists organizations offering resources and services for 2SLGBTQ+ people in Yukon. You'll find options for major cities, territory-wide services, and online support.", pageLocale)}
+            {t("ResourcesPage.yukonIntro", "This table lists organizations offering resources and services for 2SLGBTQ+ people in Yukon.", pageLocale)}
           </p>
           <JumpTo pageLocale={pageLocale} sections={["territory-wide", "whitehorse"]} />
           <ResourceTagFilters tags={availableTags} pageLocale={pageLocale} activeTag={activeTag} onTagChange={setActiveTag} />

@@ -167,6 +167,15 @@
     "seoInclude": true
   },
   {
+    "page": "nt",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.nwt",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
     "page": "ns",
     "priority": 0.7,
     "changefreq": "monthly",
@@ -264,6 +273,15 @@
     "seoInclude": true
   },
   {
+    "page": "pei",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.pei",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
     "page": "qc",
     "priority": 0.7,
     "changefreq": "monthly",
@@ -353,9 +371,11 @@
       "bc/resources",
       "sk/resources",
       "mb/resources",
-      "ns/resources",
       "nb/resources",
+      "nt/resources",
+      "ns/resources",
       "on/resources",
+      "pei/resources",
       "qc/resources",
       "yt/resources"
     ],
@@ -392,21 +412,31 @@
     "seoInclude": true
   },
   {
-    "page": "ns/resources",
-    "priority": 0.6,
-    "changefreq": "monthly",
-    "lastUpdated": "2026-12-03",
-    "labelKey": "Pages.novaScotiaResources",
-    "parent": "resources",
-    "isSection": false,
-    "seoInclude": true
-  },
-  {
     "page": "nb/resources",
     "priority": 0.6,
     "changefreq": "monthly",
     "lastUpdated": "2026-12-03",
     "labelKey": "Pages.newBrunswickResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "nt/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.nwtResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "ns/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.novaScotiaResources",
     "parent": "resources",
     "isSection": false,
     "seoInclude": true
@@ -427,6 +457,16 @@
     "changefreq": "monthly",
     "lastUpdated": "2026-08-04",
     "labelKey": "Pages.ontarioResources",
+    "parent": "resources",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "pei/resources",
+    "priority": 0.6,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.peiResources",
     "parent": "resources",
     "isSection": false,
     "seoInclude": true

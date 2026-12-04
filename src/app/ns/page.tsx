@@ -34,7 +34,7 @@ export default function Quebec() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "nb"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "nb", "pei"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="ns" pageLocale={pageLocale} />

@@ -252,10 +252,12 @@ a.secondary {
 :global(.canada-map .prov-ON),
 :global(.canada-map .prov-MB),
 :global(.canada-map .prov-AB),
+:global(.canada-map .prov-PE),
 :global(.canada-map .prov-QC),
 :global(.canada-map .prov-NS),
 :global(.canada-map .prov-BC),
 :global(.canada-map .prov-YT),
+:global(.canada-map .prov-NT),
 :global(.canada-map .prov-NB),
 :global(.canada-map .prov-SK) {
   cursor: pointer;

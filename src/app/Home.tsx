@@ -50,7 +50,9 @@ export default function Home({ locale }: HomeProps) {
     [Provinces.QC]: "/qc",
     [Provinces.NS]: "/ns",
     [Provinces.NB]: "/nb",
+    [Provinces.NT]: "/nt",
     [Provinces.BC]: "/bc",
+    [Provinces.PE]: "/pei",
     [Provinces.SK]: "/sk",
     [Provinces.YT]: "/yt",
   };
@@ -69,7 +71,9 @@ export default function Home({ locale }: HomeProps) {
     { href: "/mb", label: "Manitoba" },
     { href: "/ns", label: "Nova Scotia" },
     { href: "/nb", label: "New Brunswick" },
+    { href: "/nt", label: "Northwest Territories" },
     { href: "/on", label: "Ontario" },
+    { href: "/pei", label: "Prince Edward Island" },
     { href: "/qc", label: "Québec" },
     { href: "/yt", label: "Yukon" },
   ];
@@ -113,16 +117,16 @@ export default function Home({ locale }: HomeProps) {
         onHoverColor: "#f4f2f9c8"
       },
       [Provinces.NT]: {
-        fillColor: "#1b1b1ee4",
-        onHoverColor: "#1b1b1ee4"
+        fillColor: "#bda2bf",
+        onHoverColor: "#f4f2f9c8"
       },
       [Provinces.NU]: {
         fillColor: "#1b1b1ee4",
         onHoverColor: "#1b1b1ee4"
       },
       [Provinces.PE]: {
-        fillColor: "#1b1b1ee4",
-        onHoverColor: "#1b1b1ee4"
+        fillColor: "rgb(180, 179, 219)",
+        onHoverColor: "#f4f2f9c8"
       },
       [Provinces.NL]: {
         fillColor: "#1b1b1ee4",

@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.4.4",
+    "date": "2026-12-03",
+    "changes": [
+      "Added Northwest Territories and Prince Edward Island resources"
+    ]
+  },
+  {
     "version": "1.4.3",
     "date": "2026-12-03",
     "changes": [

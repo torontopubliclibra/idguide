@@ -228,6 +228,57 @@
             ]
         }
     ],
+    "peiResources": [
+        {
+            "name": "PEI Transgender Network (PEITN)",
+            "url": "https://www.peitn.com/",
+            "description": [
+                "Advocacy",
+                "Peer support"
+            ]
+        }
+    ],
+    "nwtResources": [
+        {
+            "name": "Northwest Territories Human Rights Commission (NWTHRC)",
+            "url": "https://nwthumanrights.ca/",
+            "description": [
+                "Advocacy",
+                "Legal services",
+                "Legal information"
+            ]
+        },
+        {
+            "name": "Northwest Territories Legal Aid Commission",
+            "url": "https://gnwt.ca/laws-crime-and-justice/victim-services/legal-aid?justice=en",
+            "description": [
+                "Advocacy",
+                "Legal services",
+                "Legal information"
+            ]
+        },
+        {
+            "name": "Northern Mosaic Network Trans+ Support Fund",
+            "url": "https://www.northernmosaic.net/trans-support-fund",
+            "description": [
+                "Medical funding"
+            ]
+        },
+        {
+            "region": "Yellowknife",
+            "id": "yellowknife",
+            "resources": [
+                {
+                    "name": "Northern Mosaic Network",
+                    "url": "https://www.northernmosaic.net/",
+                    "description": [
+                        "Peer support",
+                        "Advocacy"
+                    ]
+                }
+            ]
+        }
+    ],
     "ytResources": [
         {
             "name": "Yukon Human Rights Commission",

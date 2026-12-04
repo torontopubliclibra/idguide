@@ -37,7 +37,7 @@ export default function NewBrunswick() {
               </li>
             </ul>
           </div>
-          <SeeAlso pages={["start", "guides", "resources", "ns"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "guides", "resources", "ns", "pei"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="nb" pageLocale={pageLocale} />

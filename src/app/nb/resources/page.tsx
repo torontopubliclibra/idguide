@@ -66,7 +66,7 @@ export default function NbResources() {
             onTagChange={setActiveTag}
           />
           <p>{t("ResourcesPage.suggestion", "If you have a suggestion for a resource to add, or you spot an error, please", pageLocale)} <Link href="mailto:contact@idguide.ca">{t("ResourcesPage.contactUs", "contact us", pageLocale)}</Link>. {t("Disclaimers.disclaimer-4", "Your feedback helps keep this resource accurate and useful for everyone.", pageLocale)}</p>
-          <SeeAlso pages={["start", "ns/resources", "resources"]} pageLocale={pageLocale} />
+          <SeeAlso pages={["start", "ns/resources", "pei/resources", "resources"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="nb/resources" pageLocale={pageLocale} />
