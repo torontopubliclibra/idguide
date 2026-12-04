@@ -55,17 +55,27 @@ export default function Resources() {
               <Link href="/mb/resources">{t("ResourcesPage.mb", "Manitoba resources", pageLocale)}</Link>
             </li>
             <li>
+              <Link href="/nb/resources">{t("ResourcesPage.nb", "New Brunswick resources", pageLocale)}</Link>
+            </li>
+            <li>
+              <Link href="/nt/resources">{t("ResourcesPage.nwt", "Northwest Territories resources", pageLocale)}</Link>
+            </li>
+            <li>
               <Link href="/ns/resources">{t("ResourcesPage.ns", "Nova Scotia resources", pageLocale)}</Link>
             </li>
             <li>
               <Link href="/on/resources">{t("ResourcesPage.on", "Ontario resources", pageLocale)}</Link>
             </li>
             <li>
+              <Link href="/pei/resources">{t("ResourcesPage.pei", "Prince Edward Island resources", pageLocale)}</Link>
+            </li>
+            <li>
               <Link href="/qc/resources">{t("ResourcesPage.qc", "Québec resources", pageLocale)}</Link>
             </li>
             <li>
               <Link href="/sk/resources">{t("ResourcesPage.sk", "Saskatchewan resources", pageLocale)}</Link>
-            </li><li>
+            </li>
+            <li>
               <Link href="/yt/resources">{t("ResourcesPage.yt", "Yukon resources", pageLocale)}</Link>
             </li>
           </ul>
