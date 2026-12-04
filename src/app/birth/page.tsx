@@ -25,15 +25,16 @@ export default function Guides() {
         <div className={`main ${styles.main}`}>
           <div>
             <p>{t("birthCertificates.process", "The process for updating your birth certificate will vary depending on the province or territory in which you were born", pageLocale)}:</p>
+            <h3>New Brunswick</h3>
+            <ul style={{ margin: '1.5rem 0', lineHeight: '2.3rem' }}>
+              <li>
+                <Link href="/nb/birth">{t("Pages.nbBirthCertificates", "New Brunswick birth certificates", pageLocale)}</Link>
+              </li>
+            </ul>
             <h3>Ontario</h3>
             <ul style={{ margin: '1.5rem 0', lineHeight: '2.3rem' }}>
               <li>
                 <Link href="/on/birth">{t("Pages.ontarioBirthCertificates", "Ontario birth certificates", pageLocale)}</Link>
-              </li>
-              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
-                For further assistance with Ontario birth certificates check out our <Link href="/on/resources" >
-                  Ontario resources
-                </Link>.
               </li>
             </ul>
             <p>

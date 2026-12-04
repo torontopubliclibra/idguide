@@ -77,7 +77,8 @@
       "mb/name",
       "on/name",
       "qc/name",
-      "ns/name"
+      "ns/name",
+      "nb/name"
     ]
   },
   {
@@ -137,6 +138,44 @@
     "seoInclude": true
   },
   {
+    "page": "nb",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.newBrunswick",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "nb/name",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.nbNameChanges",
+    "parent": "name",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "nb/birth",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.nbBirthCertificates",
+    "parent": "birth",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
+    "page": "ns",
+    "priority": 0.7,
+    "changefreq": "monthly",
+    "lastUpdated": "2026-12-03",
+    "labelKey": "Pages.novaScotia",
+    "isSection": false,
+    "seoInclude": true
+  },
+  {
     "page": "on",
     "priority": 0.7,
     "changefreq": "monthly",
@@ -165,7 +204,8 @@
     "isSection": true,
     "seoInclude": true,
     "children": [
-      "on/birth"
+      "on/birth",
+      "nb/birth"
     ]
   },
   {
@@ -243,29 +283,11 @@
     "seoInclude": true
   },
   {
-    "page": "nb",
-    "priority": 0.7,
-    "changefreq": "monthly",
-    "lastUpdated": "2026-12-03",
-    "labelKey": "Pages.newBrunswick",
-    "isSection": false,
-    "seoInclude": true
-  },
-  {
     "page": "yt",
     "priority": 0.7,
     "changefreq": "monthly",
     "lastUpdated": "2026-12-03",
     "labelKey": "Pages.yt",
-    "isSection": false,
-    "seoInclude": true
-  },
-  {
-    "page": "ns",
-    "priority": 0.7,
-    "changefreq": "monthly",
-    "lastUpdated": "2026-12-03",
-    "labelKey": "Pages.novaScotia",
     "isSection": false,
     "seoInclude": true
   },

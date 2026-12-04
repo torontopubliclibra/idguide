@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.4.3",
+    "date": "2026-12-03",
+    "changes": [
+      "Added New Brunswick name change and birth certificate support"
+    ]
+  },
+  {
     "version": "1.4.2",
     "date": "2026-12-03",
     "changes": [

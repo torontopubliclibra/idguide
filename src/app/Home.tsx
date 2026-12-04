@@ -77,7 +77,7 @@ export default function Home({ locale }: HomeProps) {
   const customizeProvince = (): { [key in Provinces]?: ProvinceCustomizations } => {
     return {
       [Provinces.ON]: {
-        fillColor: "rgb(180, 179, 219)",
+        fillColor: "#abbfa2",
         onHoverColor: "#f4f2f9c8",
       },
       [Provinces.MB]: {
@@ -97,19 +97,19 @@ export default function Home({ locale }: HomeProps) {
         onHoverColor: "#f4f2f9c8"
       },
       [Provinces.BC]: {
-        fillColor: "#abbfa2",
+        fillColor: "rgb(180, 179, 219)",
         onHoverColor: "#f4f2f9c8",
       },
       [Provinces.SK]: {
-        fillColor: "#abbfa2",
+        fillColor: "rgb(180, 179, 219)",
         onHoverColor: "#f4f2f9c8",
       },
       [Provinces.YT]: {
-        fillColor: "#abbfa2",
+        fillColor: "rgb(180, 179, 219)",
         onHoverColor: "#f4f2f9c8"
       },
       [Provinces.NB]: {
-        fillColor: "#abbfa2",
+        fillColor: "#bda2bf",
         onHoverColor: "#f4f2f9c8"
       },
       [Provinces.NT]: {

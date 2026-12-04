@@ -233,7 +233,7 @@ a.secondary {
   flex-shrink: 0;
 }
 
-.legendFull {
+.legendResources {
   background: rgb(180, 179, 219);
 }
 
@@ -241,7 +241,7 @@ a.secondary {
   background: #bda2bf;
 }
 
-.legendResources {
+.legendFull {
   background: #abbfa2;
 }
 

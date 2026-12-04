@@ -27,9 +27,15 @@ export default function NsName() {
         <h2 className="page-title">{t("Pages.novaScotiaNameChanges", "Nova Scotia name changes", pageLocale)}<Image src="/icon/draft.svg" alt={t("Pages.nameChanges", "Name changes", pageLocale)} width={30} height={30} /></h2>
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
-          <JumpTo sections={["process", "adultSteps", "youthSteps", "importantConsiderations"]} pageLocale={pageLocale} />
+          <JumpTo sections={["process", "requirements", "adultSteps", "youthSteps", "importantConsiderations"]} pageLocale={pageLocale} />
           <h3 id='process'>{t("Subheadings.process", "Process", pageLocale)}</h3>
           {useRenderCopy()(copy["process"])}
+
+          <h3 id='requirements'>{t("Subheadings.requirements", "Requirements", pageLocale)}</h3>
+          {useRenderCopy()(copy["requirements"])}
+
+          <h4 id='informationYoullNeedToProvide'>{t("Subheadings.informationYoullNeedToProvide", "Information You'll Need to Provide", pageLocale)}</h4>
+          {useRenderCopy()(copy["informationYoullNeedToProvide"])}
 
           <h3 id='adultSteps'>{t("Subheadings.adultSteps16", "For adults (age 16 or older)", pageLocale)}</h3>
           {useRenderCopy()(copy["adultSteps"])}
@@ -37,13 +43,17 @@ export default function NsName() {
           <h3 id='youthSteps'>{t("Subheadings.youthSteps15", "For youth (age 15 or under)", pageLocale)}</h3>
           {useRenderCopy()(copy["youthSteps"])}
 
+          <h3 id='importantConsiderations'>{t("Subheadings.importantConsiderations", "Important considerations", pageLocale)}</h3>
+          <h4 id='indigenousApplicantsAndSingleNameChanges'>{t("Subheadings.indigenousApplicantsAndSingleNameChanges", "Indigenous applicants and single name changes", pageLocale)}</h4>
+          {useRenderCopy()(copy["indigenousApplicantsAndSingleNameChanges"])}
+
           <hr />
           <SourcesList sources={sources} />
           <SeeAlso pages={["start", "ns/resources"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
         <LastUpdated page="ns/name" pageLocale={pageLocale} />
-      </main>
-    </div>
+      </main >
+    </div >
   );
 }

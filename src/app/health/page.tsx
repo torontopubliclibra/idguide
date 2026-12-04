@@ -30,11 +30,6 @@ export default function Guides() {
               <li>
                 <Link href="/on/health">{t("Pages.ontarioHealthCards", "Ontario health card updates", pageLocale)}</Link>
               </li>
-              <li style={{ marginLeft: '1.5rem', textDecoration: "none" }}>
-                For further assistance with Ontario health cards check out our <Link href="/on/resources" >
-                  Ontario Resources
-                </Link>.
-              </li>
             </ul>
             <p>
               <small>{t("Site.workInProgress", "We're working to add more provinces and territories. Check back soon for expanded support across Canada.", pageLocale)}</small>

@@ -27,6 +27,12 @@ export default function NewBrunswick() {
             <p>{t("Province.newBrunswick", "This is a full list of pages specific to New Brunswick", pageLocale)}:</p>
             <ul className="button-list">
               <li>
+                <Link href="/nb/name">{t("Pages.nbNameChanges", "New Brunswick name changes", pageLocale)}</Link>
+              </li>
+              <li>
+                <Link href="/nb/birth">{t("Pages.nbBirthCertificates", "New Brunswick birth certificates", pageLocale)}</Link>
+              </li>
+              <li>
                 <Link href="/nb/resources">{t("Pages.newBrunswickResources", "New Brunswick resources", pageLocale)}</Link>
               </li>
             </ul>

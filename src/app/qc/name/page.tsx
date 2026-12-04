@@ -27,9 +27,12 @@ export default function QcName() {
         <h2 className="page-title">{t("Pages.quebecNameChanges", "Québec name changes", pageLocale)}<Image src="/icon/draft.svg" alt={t("Pages.nameChanges", "Name changes", pageLocale)} width={30} height={30} /></h2>
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
-          <JumpTo sections={["process", "adultSteps", "youthSteps", "importantConsiderations"]} pageLocale={pageLocale} />
+          <JumpTo sections={["process", "requirements", "adultSteps", "youthSteps", "importantConsiderations"]} pageLocale={pageLocale} />
           <h3 id='process'>{t("Subheadings.process", "Process", pageLocale)}</h3>
           {useRenderCopy()(copy["process"])}
+
+          <h3 id='requirements'>{t("Subheadings.requirements", "Requirements", pageLocale)}</h3>
+          {useRenderCopy()(copy["requirements"])}
 
           <h3 id='adultSteps'>{t("Subheadings.adultSteps", "For adults (age 18 or older)", pageLocale)}</h3>
           {useRenderCopy()(copy["adultSteps"])}
