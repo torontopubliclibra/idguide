@@ -14,7 +14,7 @@ export default function Pei() {
   const pageLocale = usePageLocale();
 
   useEffect(() => {
-    document.title = `${t("Pages.newBrunswick", "New Brunswick", pageLocale)} | ${t("Site.name", "I.D. Guide", pageLocale)}`;
+    document.title = `${t("Pages.pei", "Prince Edward Island", pageLocale)} | ${t("Site.name", "I.D. Guide", pageLocale)}`;
   }, [pageLocale]);
 
   return (
