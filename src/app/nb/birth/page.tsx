@@ -56,7 +56,7 @@ export default function NbBirthPage() {
           <SeeAlso pages={["start", "on/resources", "on/name", "on/health", "on/id"]} pageLocale={pageLocale} />
         </div>
         <div className="stacks"></div>
-        <LastUpdated page="on/birth" pageLocale={pageLocale} />
+        <LastUpdated page="nb/birth" pageLocale={pageLocale} />
       </main>
     </div>
   );
