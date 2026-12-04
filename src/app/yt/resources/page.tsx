@@ -45,11 +45,11 @@ export default function YkResources() {
         <div className="stacks flipped"></div>
         <div className={`main ${styles.main}`}>
           <p className={styles.intro}>
-            {t("ResourcesPage.yukonIntro", "This table lists organizations offering resources and services for 2SLGBTQ+ people in Yukon. You'll find options for major cities, province-wide services, and online support.", pageLocale)}
+            {t("ResourcesPage.yukonIntro", "This table lists organizations offering resources and services for 2SLGBTQ+ people in Yukon. You'll find options for major cities, territory-wide services, and online support.", pageLocale)}
           </p>
-          <JumpTo pageLocale={pageLocale} sections={["province-wide", "whitehorse"]} />
+          <JumpTo pageLocale={pageLocale} sections={["territory-wide", "whitehorse"]} />
           <ResourceTagFilters tags={availableTags} pageLocale={pageLocale} activeTag={activeTag} onTagChange={setActiveTag} />
-          <h3 id="province-wide">{t("Subheadings.provinceWide", "Province-wide", pageLocale)}</h3>
+          <h3 id="territory-wide">{t("Subheadings.territoryWide", "Territory-wide", pageLocale)}</h3>
           <ResourceList
             resources={provinceWideResources}
             pageLocale={pageLocale}

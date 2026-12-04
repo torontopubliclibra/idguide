@@ -9,9 +9,9 @@ import { t } from "../lib/i18n";
 import SeeAlso from "../components/SeeAlso";
 
 type Goal = "name" | "gender" | "both" | null;
-type Province = "alberta" | "manitoba" | "ontario" | "novaScotia" | "quebec" | "other" | null;
+type Province = "alberta" | "manitoba" | "ontario" | "novaScotia" | "newBrunswick" | "quebec" | "other" | null;
 type CitizenshipStatus = "citizen" | "pr" | null;
-type Birthplace = "ontario" | "other" | null;
+type Birthplace = "ontario" | "newBrunswick" | "other" | null;
 
 interface StartSelections {
   goal: Goal;
@@ -80,27 +80,32 @@ function buildActionPlan(selections: StartSelections, pageLocale: string): Actio
   const isAlberta = selections.province === "alberta";
   const isManitoba = selections.province === "manitoba";
   const isNovaScotia = selections.province === "novaScotia";
+  const isNewBrunswick = selections.province === "newBrunswick";
   const isQuebec = selections.province === "quebec";
   const isCitizen = selections.status === "citizen";
   const isPR = selections.status === "pr";
   const isOntarioBorn = selections.birthplace === "ontario";
+  const isNewBrunswickBorn = selections.birthplace === "newBrunswick";
 
   const actions: ActionItem[] = [];
 
   if (name) {
-    if (!isOntario && !isAlberta && !isManitoba && !isNovaScotia && !isQuebec) {
+    if (!isOntario && !isAlberta && !isManitoba && !isNovaScotia && !isQuebec && !isNewBrunswick) {
       actions.push({ href: "/name", label: t("StartPage.action.changeLegalName", undefined, pageLocale) });
     }
     if (isOntario) actions.push({ href: "/on/name", label: t("StartPage.action.changeLegalNameOntario", undefined, pageLocale) });
     if (isAlberta) actions.push({ href: "/ab/name", label: t("StartPage.action.changeLegalNameAlberta", undefined, pageLocale) });
     if (isManitoba) actions.push({ href: "/mb/name", label: t("StartPage.action.changeLegalNameManitoba", undefined, pageLocale) });
+    if (isNewBrunswick) actions.push({ href: "/nb/name", label: t("StartPage.action.changeLegalNameNewBrunswick", undefined, pageLocale) });
     if (isNovaScotia) actions.push({ href: "/ns/name", label: t("StartPage.action.changeLegalNameNovaScotia", undefined, pageLocale) });
     if (isQuebec) actions.push({ href: "/qc/name", label: t("StartPage.action.changeLegalNameQuebec", undefined, pageLocale) });
   }
 
   if (gender && isCitizen) {
-    if (isOntario && isOntarioBorn) {
+    if (isOntarioBorn) {
       actions.push({ href: "/on/birth", label: t("StartPage.action.updateGenderBirthCertificateOntario", undefined, pageLocale) });
+    } else if (isNewBrunswickBorn) {
+      actions.push({ href: "/nb/birth", label: t("StartPage.action.updateGenderBirthCertificateNewBrunswick", undefined, pageLocale) });
     } else {
       actions.push({ href: "/birth", label: t("StartPage.action.updateGenderBirthCertificate", undefined, pageLocale) });
     }
@@ -230,7 +235,7 @@ export default function Start() {
   const [hasHydratedSelections] = useState<boolean>(true);
 
   const [step, setStep] = useState<number>(1);
-  const asksBirthplace = selections.province === "ontario" && selections.status === "citizen";
+  const asksBirthplace = (selections.province === "ontario" || selections.province === "newBrunswick") && selections.status === "citizen";
   const actionPlanStep = asksBirthplace ? 5 : 4;
   const totalQuestions = asksBirthplace ? 4 : 3;
 
@@ -257,6 +262,7 @@ export default function Start() {
   const provinceOptions: ChoiceOption<Exclude<Province, null>>[] = [
     { id: "province-alberta", value: "alberta", label: t("Site.alberta", "Alberta", pageLocale) },
     { id: "province-manitoba", value: "manitoba", label: t("Site.manitoba", "Manitoba", pageLocale) },
+    { id: "province-newBrunswick", value: "newBrunswick", label: t("Site.newBrunswick", "New Brunswick", pageLocale) },
     { id: "province-novaScotia", value: "novaScotia", label: t("Site.novaScotia", "Nova Scotia", pageLocale) },
     { id: "province-ontario", value: "ontario", label: t("Site.ontario", "Ontario", pageLocale) },
     { id: "province-quebec", value: "quebec", label: t("Site.quebec", "Québec", pageLocale) },
@@ -270,6 +276,7 @@ export default function Start() {
 
   const birthplaceOptions: ChoiceOption<Exclude<Birthplace, null>>[] = [
     { id: "birthplace-ontario", value: "ontario", label: t("Site.ontario", "Ontario", pageLocale) },
+    { id: "birthplace-newBrunswick", value: "newBrunswick", label: t("Site.newBrunswick", "New Brunswick", pageLocale) },
     { id: "birthplace-other", value: "other", label: t("StartPage.otherProvinceTerritory", "Another province or territory", pageLocale) },
   ];
 
